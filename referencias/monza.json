@@ -1,0 +1,107 @@
+{
+  "pista": "monza",
+  "melhor_tempo_ms": 110080,
+  "melhor_tempo_str": "1:50.080",
+  "data": "2026-12-21 01:34:19",
+  "trechos": {
+    "0": {
+      "tempo_ms": 8125,
+      "vel_min": 236.4,
+      "vel_med": 256.0,
+      "gas_med": 100.0,
+      "brake_max": 0.0,
+      "tc_pct": 0.0,
+      "abs_pct": 0.0,
+      "ponto_freio": null,
+      "ponto_gas": 0.1001
+    },
+    "1": {
+      "tempo_ms": 14373,
+      "vel_min": 63.8,
+      "vel_med": 143.7,
+      "gas_med": 65.3,
+      "brake_max": 100.0,
+      "tc_pct": 11.2,
+      "abs_pct": 8.8,
+      "ponto_freio": 0.1315,
+      "ponto_gas": 0.2002
+    },
+    "2": {
+      "tempo_ms": 9782,
+      "vel_min": 166.2,
+      "vel_med": 212.1,
+      "gas_med": 100.0,
+      "brake_max": 0.0,
+      "tc_pct": 0.0,
+      "abs_pct": 0.0,
+      "ponto_freio": null,
+      "ponto_gas": 0.3003
+    },
+    "3": {
+      "tempo_ms": 12655,
+      "vel_min": 90.1,
+      "vel_med": 163.1,
+      "gas_med": 67.1,
+      "brake_max": 100.0,
+      "tc_pct": 12.7,
+      "abs_pct": 5.2,
+      "ponto_freio": 0.3435,
+      "ponto_gas": 0.4001
+    },
+    "4": {
+      "tempo_ms": 13108,
+      "vel_min": 129.4,
+      "vel_med": 157.9,
+      "gas_med": 68.5,
+      "brake_max": 85.5,
+      "tc_pct": 1.2,
+      "abs_pct": 1.5,
+      "ponto_freio": 0.4223,
+      "ponto_gas": 0.5001
+    },
+    "5": {
+      "tempo_ms": 10640,
+      "vel_min": 130.0,
+      "vel_med": 195.7,
+      "gas_med": 100.0,
+      "brake_max": 0.0,
+      "tc_pct": 0.5,
+      "abs_pct": 0.0,
+      "ponto_freio": null,
+      "ponto_gas": 0.6004
+    },
+    "6": {
+      "tempo_ms": 9982,
+      "vel_min": 137.4,
+      "vel_med": 206.1,
+      "gas_med": 66.7,
+      "brake_max": 100.0,
+      "tc_pct": 0.5,
+      "abs_pct": 3.0,
+      "ponto_freio": 0.6574,
+      "ponto_gas": 0.6997
+    },
+    "7": {
+      "tempo_ms": 10540,
+      "vel_min": 146.3,
+      "vel_med": 197.9,
+      "gas_med": 98.9,
+      "brake_max": 0.0,
+      "tc_pct": 2.4,
+      "abs_pct": 0.0,
+      "ponto_freio": null,
+      "ponto_gas": 0.8006
+    },
+    "8": {
+      "tempo_ms": 9483,
+      "vel_min": 134.1,
+      "vel_med": 216.7,
+      "gas_med": 63.7,
+      "brake_max": 100.0,
+      "tc_pct": 0.0,
+      "abs_pct": 1.6,
+      "ponto_freio": 0.8646,
+      "ponto_gas": 0.8646
+    }
+  }
+}
