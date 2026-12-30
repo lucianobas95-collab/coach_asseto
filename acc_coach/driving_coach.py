@@ -180,12 +180,12 @@ class DrivingCoach:
     def _tyres(self, pressures, now):
         if now - self.last_warning <= 60 or self.last_lap < 1:
             return
-        low, high = (26.5, 27.1) if self.detailed else (25.8, 27.3)
+        low, high = (26.0, 27.2) if self.detailed else (25.8, 27.3)
         if min(pressures) < low:
             limit = "da janela ideal" if self.detailed else "de vinte e seis"
             self.say(f"Atenção, pneu abaixo {limit}.")
         elif max(pressures) > high:
-            limit = "da janela ideal" if self.detailed else "de vinte e sete vírgula três"
+            limit = "da janela ideal" if self.detailed else "de vinte e sete vírgula dois"
             self.say(f"Atenção, pneu acima {limit}.")
         else:
             return
